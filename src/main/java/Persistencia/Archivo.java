@@ -8,10 +8,6 @@ import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
 
-/**
- * Clase generica sencilla para guardar y recuperar objetos serializados en un archivo.
- * Basada en la clase Archivo<A> del material "Manejo de Archivos en Java".
- */
 public class Archivo<A> {
 
     private File fila;
